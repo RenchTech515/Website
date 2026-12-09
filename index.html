@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SDIHS — Grade 8 TLE</title>
+<style>
+body { font-family: "Times New Roman", serif; margin: 0; }
+
+.top-header {
+    background: #00703C;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.top-nav {
+    background: #00703C;
+    display: flex;
+    flex-wrap: wrap;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+.top-nav button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 14px 16px;
+    font-size: 15px;
+    cursor: pointer;
+    border-right: 1px solid rgba(255,255,255,0.15);
+}
+.top-nav button:hover { background: #008F4C; }
+
+.wrapper { display: flex; }
+
+.sidebar {
+    width: 180px;
+    background: #E8E8E8;
+    min-height: 500px;
+}
+.sidebar button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    padding: 14px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #ccc;
+}
+.sidebar button:hover { background: #D8D8D8; }
+
+.content {
+    flex: 1;
+    padding: 25px;
+    min-height: 500px;
+    line-height: 1.8;
+}
+.content h2 { color: #00703C; border-bottom: 2px solid #00703C; padding-bottom: 5px; }
+
+footer {
+    background: #00703C;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    clear: both;
+}
+</style>
+</head>
+<body>
+
+<div class="top-header">
+<h3>Santa Domingo Integrated High School</h3>
+<p>Grade 8 — TLE Industrial Arts<br>3rd Quarter — Week 5<p>
+</div>
+<!DOCTYPE html>
+<html>
+<body>
+<h1></h1>
+<img
+src="images.jpg"style="width:150px;height:150px;center">
+<div class="top-nav">
+<button onclick="showHome()">Home</button>
+<button onclick="showGuide()">Guide Card</button>
+<button onclick="showInfo()">Information Sheet</button>
+<button onclick="showActivity()">Activity</button>
+<button onclick="showAssess()">Assessment</button>
+<button onclick="showEnrich()">Enrichment</button>
+<button onclick="showAbout()">About Us</button>
+</div>
+
+<div class="wrapper">
+<div class="sidebar">
+<button onclick="showPerf()">Performance Standard</button>
+<button onclick="showContent()">Content Standard</button>
+<button onclick="showComp()">Competencies</button>
+<button onclick="showRef()">References</button>
+</div>
+
+<div class="content" id="page">
+<h1>Grade 8 — TLE Industrial Arts</h1>
+<h2>Simple Diagnostics and Troubleshooting</h2>
+<p><strong>Welcome!</strong> Click any button above or on the left to navigate through your lesson.</p>
+<p>This is your learning module for TLE — Industrial Arts, Quarter 3, Week 5.</p>
+</div>
+</div>
+
+<footer>
+<p>&copy; 2026 — Santa Domingo Integrated High School</p>
+<p>Developed by:</p><p>Jamito, Jerson Renz D.</p><p>,Jeffrey Reformado</p>
+</footer>
+
+<script>
+function showHome() {document.getElementById("page").innerHTML =
+'<h2>Welcome to Your Learning Module!</h2>' +
+'<p>Welcome to <strong>Week 5 of Grade 8 TLE — Industrial Arts</strong>.</p>' +
+'<p>Topic: <strong>Simple Diagnostics and Troubleshooting</strong></p>' +
+'<p>Click any button to explore each section. Good luck!</p>';}
+
+function showGuide() {document.getElementById("page").innerHTML =
+'<h2>GUIDE CARD</h2>' +
+'<h3>Introduction</h3>' +
+'<p>We use tools, equipment, and machines every day in our workshop. Sometimes, these things stop working properly. When a machine or tool is not working correctly, it does not mean it is already broken. Many problems can be fixed if we know how to find the cause of the problem. This process is called <strong>diagnostics and troubleshooting</strong>.</p>' +
+'<h3>Learning Objectives</h3>' +
+'<ol>' +
+'<li>Define what diagnostics and troubleshooting mean;</li>' +
+'<li>Identify common signs and symptoms of equipment malfunction;</li>' +
+'<li>Follow the basic steps in diagnosing simple problems;</li>' +
+'<li>Observe safety precautions when checking equipment; and</li>' +
+'<li>Appreciate the importance of proper maintenance and simple troubleshooting.</li>' +
+'</ol>';}
+
+function showInfo() {document.getElementById("page").innerHTML =
+'<h2>INFORMATION SHEET</h2>' +
+'<h3>What is Diagnostics?</h3>' +
+'<p><strong>Diagnostics</strong> is the process of identifying a problem or determining the cause of a malfunction in a machine, tool, or equipment.</p>' +
+'<h3>What is Troubleshooting?</h3>' +
+'<p><strong>Troubleshooting</strong> is the systematic process of solving a problem. It is what you do after you have identified the problem — finding a way to fix it.</p>' +
+'<h3>Common Symptoms of Equipment Problems</h3>' +
+'<p><strong>1. Will not start</strong> — No power, loose connection, or faulty switch.</p>' +
+'<p><strong>2. Unusual noise</strong> — Loose parts, lack of lubrication.</p>' +
+ '<p><strong>3. Overheating</strong> — Blocked ventilation, overuse, dirty motor.</p>' +
+'<p><strong>4. Shaking or vibration</strong> — Not level surface, loose screws.</p>' +
+'<p><strong>5. Poor performance</strong> — Dull blades, low power, dirty filters.</p>' +
+'<h3>Basic Steps in Simple Diagnostics</h3>' +
+'<p><strong>Step 1 — Observe the problem.</strong></p>' +
+'<p><strong>Step 2 — Check the obvious causes first.</strong></p>' +
+'<p><strong>Step 3 — Identify possible causes.</strong></p>' +
+'<p><strong>Step 4 — Test one solution at a time.</strong></p>' +
+'<p><strong>Step 5 — Verify that the problem is solved.</strong></p>' +
+'<h3>Safety Precautions</h3>' +
+'<p>• Turn off and unplug before checking.</p>' +
+'<p>• Do not disassemble parts you do not understand.</p>' +
+'<p>• Report serious problems to your teacher.</p>';}
+
+function showActivity() { document.getElementById("page").innerHTML =
+'<h2>ACTIVITY</h2>' +
+'<h3>Activity 1 — Identify the Symptom</h3>' +
+'<p>1. Situation: The electric fan is plugged in but will not spin.</p>' +
+'<p>Symptom: ___________________ Cause: ___________________</p><br>' +
+'<p>2. Situation: The drill makes loud grinding noise.</p>' +
+'<p>Symptom: ___________________ Cause: ___________________</p><br>' +
+'<p>3. Situation: The motor feels very hot after 15 minutes.</p>' +
+'<p>Symptom: ___________________ Cause: ___________________</p><br>' +
+'<h3>Activity 2 — Arrange the Steps</h3>' +
+'<p>___ Verify the problem is solved</p>' +
+'<p>___ Observe the problem</p>' +
+'<p>___ Identify possible causes</p>' +
+'<p>___ Check obvious causes</p>' +
+'<p>___ Test one solution</p>';}
+
+function showAssess() {
+document.getElementById("page").innerHTML =
+'<h2>ASSESSMENT</h2>' +
+'<p><strong>1. What is the process of finding the cause of a problem?</strong></p>' +
+'<p>A. Repairing<br>B. Diagnostics<br>C. Replacing<br>D. Cleaning</p><br>' +
+'<p><strong>2. What should you do before checking electrical equipment?</strong></p>' +
+'<p>A. Open it<br>B. Turn off and unplug<br>C. Shake it<br>D. Pour water</p><br>' +
+'<p><strong>3. Troubleshooting means:</strong></p>' +
+'<p>A. Breaking equipment<br>B. Solving a problem<br>C. Buying new tools<br>D. Throwing things</p><br>' +
+'<p><strong>4. Which is NOT a symptom?</strong></p>' +
+'<p>A. Overheating<br>B. Smooth operation<br>C. Strange noise<br>D. Will not start</p><br>' +
+'<p><strong>5. Correct order of diagnostics:</strong></p>' +
+'<p>A. Observe→Check→Identify→Test→Verify</p>' +
+'<p>B. Check→Observe→Verify→Test→Identify</p>';}
+
+function showEnrich() {document.getElementById("page").innerHTML =
+'<h2>ENRICHMENT ACTIVITIES</h2>' +
+'<h3>Home Equipment Check</h3>' +
+'<p>With your parent or guardian, find one appliance at home that is not working properly.</p>' +
+'<p>Observe it and answer:</p>' +
+'<p>What is the equipment? _______________</p>' +
+'<p>What is the symptom? _______________</p>' +
+'<p>What could be the cause? _______________</p>' +
+'<p>Did you fix it? Yes / No</p>';}
+
+function showPerf() {document.getElementById("page").innerHTML =
+'<h2>PERFORMANCE STANDARD</h2>' +
+'<p>The learners shall be able to independently practice simple diagnostics and troubleshooting of common tools and equipment in the workplace according to standard procedures.</p>';}
+
+function showContent() {document.getElementById("page").innerHTML =
+'<h2>CONTENT STANDARD</h2>' +
+'<p>The learners demonstrate an understanding of the principles in performing simple diagnostics and troubleshooting of tools and equipment.</p>';}
+
+function showComp() {document.getElementById("page").innerHTML =
+'<h2>LEARNING COMPETENCIES</h2>' +
+'<p>• Define diagnostics and troubleshooting.</p>' +
+'<p>• Identify common symptoms of equipment problems.<p>' +
+'<p>• Follow the steps in simple diagnostics.</p>' +
+'<p>• Observe safety precautions.</p>' +
+'<p>• Suggest simple solutions to common problems.<p>';}
+
+function showRef() {document.getElementById("page").innerHTML =
+'<h2>REFERENCES</h2>' +
+'<p>K to 12 TLE — Industrial Arts Learning Module, Grade 8, Quarter 3.</p>' +
+'<p>Technical Education and Skills Development Authority (TESDA) Training Regulations.</p>';}
+
+function showAbout() {document.getElementById("page").innerHTML =
+'<h2>ABOUT US</h2>' +
+'<p><strong>Created by:</strong></p>' +
+'<p><a href="https://www.facebook.com/share/1JjAMrrr4h/">Jamito, Jerson Renz D.</a></p>' +
+'<p><a href="https://www.facebook.com/share/1D3Drv1qnS/">Jeffrey Reformado</a> </p>' +
+'<p><br><strong>Submitted to:</strong><br>Santa Domingo Integrated High School<br>Grade 8 — TLE Class</p>';}
+</script>
+
+</body>
+</html>
+
